@@ -358,8 +358,8 @@ The number of games released in a year peaked in 2008 and significantly started 
    <img src = "image/lollypop.PNG">
  </p>
 
-#### Profitable and Non-profitable Platforms.
-The PS2 platform is the most profitable platform, the PCFX platform is the least non-profitable platform.
+#### Platform Sales (2010–2016)
+PS3 and X360 recorded the highest cumulative sales among the platforms analyzed from 2010 onwards. Platform sales varied across regions, highlighting differences in market preferences.
 <p align ="center">
    <img src = "image/platforms.PNG" >
  </p>
