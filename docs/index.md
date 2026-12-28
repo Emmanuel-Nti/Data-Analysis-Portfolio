@@ -95,7 +95,7 @@ Customers can be optimally classified into 5 clusters
 </p>
 
 #### Churn Prediction 
-Targeting the top 40% of the customers, we would capture about 95% of clients who would churn.
+In the validation sample, targeting the top 40% of customers ranked by predicted churn risk captured approximately 95% of observed churners.
  <p align ="center">
    <img src = "image/cummulative gains_v1.PNG" width="800" 
      height="500">
@@ -106,13 +106,13 @@ Targeting the top 40% of the customers, we would capture about 95% of clients wh
 - Acquisition channels differ in customer retention: partner-company and referral-based customers demonstrate lower churn, suggesting stronger retention among these customer segments.
 - Geographic proximity is associated with retention, with customers living farther from the gym exhibiting higher churn.
 - Churn is higher among newer and younger customers, highlighting potential weaknesses in early-stage engagement and onboarding.
-- Churn is concentrated among higher-risk customers: the model identifies approximately 95% of churners within the top 40% of customers ranked by predicted churn risk.
+- In the validation sample, the model's cumulative gains analysis indicates that the top 40% of customers ranked by predicted churn risk captured approximately 95% of observed churners.
 
 #### 🎯 Recommendations
 - Prioritize retention interventions for the top 40% of customers identified as high risk, using targeted outreach and personalized engagement strategies.
-- Encourage migration to longer-term contracts through incentives or bundled offerings to improve customer retention.
-- Evaluate acquisition channel performance and prioritize partner and referral channels where their lower churn translates into stronger customer lifetime value.
-- Strengthen early lifecycle engagement through improved onboarding, targeted communication, and interventions for newer customers.
+- Test incentives or bundled offerings that encourage longer-term contracts, and measure whether they improve retention before scaling them.
+- Evaluate acquisition channels using both observed retention and acquisition costs; partner and referral channels showed lower churn in this dataset, but their relative customer lifetime value was not established.
+- Test early lifecycle interventions, including improved onboarding and targeted communication, to determine whether they improve retention among newer customers.
 - Use churn predictions to support retention prioritization while monitoring model performance and validating predictions against actual customer outcomes.
   
 
@@ -145,16 +145,16 @@ The funnel shows stages of customers' behavior on the app. The group sizes at ea
 - User distributions were broadly comparable across the experiment groups, and all groups were represented throughout the test period.
 - User funnel analysis shows the largest drop-off occurs early in the journey (main screen → offer stage, ~38%), identifying a key friction point in initial user engagement.
 - End-to-end conversion is approximately 47%, indicating that a substantial proportion of users who enter the funnel complete the tracked journey.
-- The tutorial stage shows comparatively weaker conversion, suggesting potential friction in the user journey.
+- Tutorial events had lower participation than the main-screen stage; because the tutorial is a separate event rather than a sequential funnel stage, this difference alone does not establish that the tutorial caused funnel drop-off or reduced conversion.
 - The A/A test found no statistically significant difference between groups A1 and A2, providing no evidence of a difference in their measured outcomes.
 - The A/B test also found no statistically significant difference between groups A and B. The results therefore do not provide sufficient statistical evidence that the tested change improved conversion.
 
 #### 🎯 Recommendations
 - Do not roll out the tested change based on the current experimental evidence, as a statistically significant improvement over the control group was not established.
 - Investigate the early funnel drop-off (main screen → offer) to identify usability issues and opportunities to improve initial engagement.
-- Review the tutorial experience to determine whether its steps introduce unnecessary friction or could be simplified.
+- Examine tutorial engagement separately and test whether tutorial use is associated with subsequent conversion before changing or simplifying the experience.
 - Design follow-up experiments targeting specific funnel stages to isolate and address conversion bottlenecks.
-- Consider a larger sample or additional testing if detecting a commercially meaningful improvement justifies further experimentation.
+- If further testing is warranted, define the commercially meaningful effect in advance and calculate the sample size needed to detect it.
 
 
 # 📌 Project: Business Metrics of Yandex Afisha
@@ -218,10 +218,10 @@ May 2018 cohort had the lowest return on investments. No cohort has recouped 100
 - Marketing efficiency differed across cohorts: September 2017 achieved the highest ROMI, followed by June 2017, while May 2018 recorded the lowest return. No cohort recovered 100% of its marketing investment within the observed period.
 
 #### 🎯 Recommendations
-- Prioritize marketing investment toward acquisition cohorts and channels demonstrating stronger LTV and ROMI, while investigating the factors behind weaker-performing segments.
-- Address low early-stage retention through improved onboarding, personalized recommendations, and lifecycle re-engagement campaigns.
+- Prioritize marketing investment toward acquisition cohorts demonstrating stronger LTV and ROMI, while investigating the factors behind weaker-performing cohorts.
+- Test onboarding improvements, personalized recommendations, and lifecycle re-engagement campaigns to determine which interventions improve early-stage retention.
 - Investigate the retention patterns of stronger-performing cohorts, particularly June 2017, to identify customer behaviours that could inform retention strategies.
-- Improve user engagement through enhanced in-app discovery, relevant event recommendations, reminders, and curated experiences.
+- Test enhancements to in-app discovery, relevant event recommendations, reminders, and curated experiences, measuring their effect on engagement.
 - Monitor cohort-level CAC, LTV, and ROMI to assess acquisition quality and guide marketing budget allocation.
 - Evaluate CAC payback over longer observation periods before increasing acquisition investment, given that none of the observed cohorts had fully recovered marketing costs.
 
@@ -254,20 +254,20 @@ About 99% of the products were sold together with others.
 
 #### 📊 General Findings
 - Product prices vary considerably, with the highest recorded unit price at approximately £38,970 and an average unit price of approximately £4.60, reflecting a wide range of product price points.
-- Large-volume purchases are driven by wholesale customers, with invoice 573585 containing 1,113 products; the top ten invoices highlight the importance of distinguishing bulk purchasing from regular customer behaviour.
+- Large-volume invoices include invoice 573585 with 1,113 products; the top ten invoices highlight the importance of distinguishing bulk transactions from regular purchasing behaviour.
 - Kitchenware is the most frequently purchased category, while plants and accessories record comparatively lower purchase volumes, indicating differences in category-level demand.
-- Monthly order volumes increased by approximately 121% between December 2018 and November 2019, with revenue higher from August to November, suggesting seasonal variation in purchasing activity.
+- Monthly order volumes increased by approximately 121% between December 2018 and November 2019, with revenue higher from August to November; this is an observed pattern over the available period, not sufficient by itself to establish recurring seasonality.
 - Regency Cakestand 3 Tier and Paper Craft Little Birdie were the highest revenue-generating products, contributing approximately £174,200 and £168,469 respectively. Home Decorations recorded the highest average revenue per unit, at approximately £23.
 - Approximately 99.7% of products were purchased as part of additional assortments, indicating substantial opportunities to analyse complementary purchasing behaviour and cross-selling patterns.
 - Certain product combinations occurred frequently, including combinations of Jumbo Bags and related variants, while Kitchenware appeared most frequently in additional assortments (~152,610 occurrences).
 
 #### 🎯 Recommendations
-- Develop product recommendation strategies using co-purchase patterns to identify complementary products, increase basket size, and improve cross-selling opportunities.
+- Use co-purchase patterns to identify complementary products for potential recommendations, then pilot the recommendations and measure their incremental effect on basket size and cross-selling.
 - Evaluate high-revenue product categories by considering their contribution to revenue, purchase frequency, and profitability before increasing marketing investment.
 - Investigate lower-volume categories such as plants and accessories to identify opportunities for assortment optimization and targeted promotions.
-- Account for seasonal purchasing patterns when planning inventory, promotions, and marketing campaigns.
-- Investigate the approximately 180 cancellations recorded for Regency Cakestand 3 Tier to identify potential product, fulfilment, or customer-experience issues.
-- Segment wholesale and regular customers when evaluating product demand and purchasing behaviour to avoid misleading conclusions from bulk orders.
+- Use the observed monthly purchasing pattern when planning inventory and promotions, and validate recurring seasonality with data from additional years.
+- Review the approximately 180 cancellations recorded for Regency Cakestand 3 Tier and compare them with order volume before concluding whether its cancellation rate is unusually high; investigate potential product, fulfilment, or customer-experience issues.
+- Where customer-type information is available, distinguish wholesale and regular customers when evaluating product demand and purchasing behaviour to avoid misleading conclusions from bulk orders.
   
 
 
@@ -294,15 +294,17 @@ Cumulative revenue from Group A exceeds Group B
  </p>
  
 #### 📊 General Findings
-- The test sample was dominated by EU participants, representing ~23% of new users on or before 21st December 2020, ensuring the results primarily reflect EU customer behavior.
+- EU participants represented approximately 23% of new users in the test population by 21 December 2020; this describes the sample composition but does not, by itself, establish that the results are representative of EU customers.
 - User behavior shows clear drop-offs: ~66% of users proceed from login to product page, and only ~50% of those proceed to purchase, while ~15% purchase without adding items to the cart.
 - Overall conversion rate across the test is ~33.3%.
 - The maximum order value is ~$500, the minimum ~$5, with a mean of ~$23.88 (SD ~72.22), indicating a wide variance in purchase sizes.
-- A statistically significant difference was observed between groups A and B, confirming that the test was correctly randomized and capable of detecting differences.
+- The purchase-event comparison between groups A and B was statistically significant at the unadjusted 5% level (p = 0.020), while the other tested events did not show statistically significant differences. If the four event tests are treated as one family, a simple Bonferroni correction would use a 0.0125 threshold, which the purchase result would not meet.
+- The analysis also identified overlapping user records across groups or test runs; these records need to be investigated to determine whether they reflect conflicting group assignments or participation across separate tests.
 
 #### 🎯 Recommendations
-- Group A outperforms Group B in both the number of customers and revenue generated.
-- Introducing the improved recommendation system is expected to reduce purchases; therefore, do not implement the change in the current form.
+- The cumulative revenue chart shows higher total revenue for Group A than Group B, but raw group totals do not account for differences in group size and do not establish that the recommendation-system change caused the difference.
+- Confirm which group received the improved recommendation system and investigate the overlapping user records to determine whether they reflect conflicting group assignments or participation across separate tests. Account for any confirmed assignment issues before interpreting the results, and compare the pre-defined primary metric using per-user outcomes, effect size, and confidence intervals before making a rollout decision.
+- Do not make a rollout decision based solely on the observed revenue difference or unadjusted significance result. Account for multiple comparisons and resolve or appropriately handle any confirmed assignment conflicts; if a valid analysis shows that the treatment reduces the pre-defined primary metric, retain the control experience or redesign the change and test it again.
  
 
 # 📌 Project: Predicting Credit Card Approvals
@@ -326,15 +328,18 @@ Customers in deciles 7-10 have less than a 50 % chance of getting their credit c
  </p>
  
 #### 📊 General Findings
-- Over 50% of credit card applications are approved, with approval likelihood strongly correlated with debt size: smaller debt increases approval probability.
-- Applicants are predominantly aged 20–40, who also have the highest approval rates; applicants over 60 are the least likely to apply and have the lowest approval probability.
-- Male applicants submit more applications than females, reflecting demographic differences in credit card demand.
-- The predictive model achieves ~88% accuracy, with the top 10% of customers having ~80% probability of approval.
-- Deciles 1–6 of applicants have more than a 50% chance of approval, while deciles 7–10 have less than a 50% chance.
+- Over 50% of credit card applications in the dataset were approved; smaller debt amounts were associated with higher historical approval rates.
+- Applicants were predominantly aged 20–40, who also had higher historical approval rates; applicants over 60 were less represented and had lower approval rates in the dataset.
+- Male applicants submitted more applications than female applicants, reflecting differences in application patterns within the dataset.
+- The predictive model achieved approximately 88% accuracy on the evaluated data, while the top decile had an estimated approval probability of approximately 80%.
+- Deciles 1–6 had predicted approval probabilities above 50%, while deciles 7–10 had predicted probabilities below 50%.
 
 #### 🎯 Recommendations
-- Approve credit card applications for customers in deciles 1–6 to maximize acceptance rates and minimize risk.
-- Do not approve applications for customers in deciles 7–10, as their likelihood of approval is low and risk is higher.
+- Treat the model as a prototype for predicting historical application approval outcomes, not as a standalone system for approving or rejecting credit applications.
+- Evaluate the model using a confusion matrix, precision, recall, specificity, ROC-AUC, and PR-AUC, alongside class-distribution and baseline comparisons; accuracy alone is not sufficient to establish model performance.
+- Assess probability calibration and select decision thresholds using independent validation data, considering the potential costs of false approvals and false rejections before any operational use.
+- Do not interpret predicted approval probability as a measure of an applicant's ability to repay or default risk; those outcomes require separate modelling using relevant repayment data.
+- Examine model performance and potential disparities across demographic groups, and assess fairness, explainability, and applicable regulatory requirements before using predictions to inform credit decisions.
 
 
 # 📌 Project: Video Games Sales Analysis 
@@ -372,3 +377,7 @@ The PS2 platform is the most profitable platform, the PCFX platform is the least
 - Prioritize Action and Shooter genres for new releases, while minimizing investment in low-performing genres like Puzzle.
 - Leverage user reviews and platform ratings as key inputs for sales forecasting and marketing prioritization.
 - Consider ESRB ratings strategically in content design and marketing to optimize regional sales performance.
+
+
+
+
