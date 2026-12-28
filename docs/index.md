@@ -73,7 +73,7 @@ An end-to-end growth analytics project using Python, DuckDB and dbt to load and 
   </p> 
 
 # 📌 Project: Customer Churn Prediction and Retention Strategy
-As a Strategy Analyst for Gym, I predicted customer churn for the gym's chain and developed retention strategies.
+Analyzed gym customer data to predict churn, identify high-risk customer segments, and develop data-driven retention strategies.
 
 ## [Detailed Analysis Notebook](https://nbviewer.org/github/Emmanuel-Nti/customer_churn_prediction_and_retention_strategy/blob/master/customer_churn_nti.ipynb)
 
@@ -91,7 +91,7 @@ Customers can be optimally classified into 5 clusters
         alt="Customer Clusters" 
         width="800" 
         height="500" 
-        style="max-width:100%; height:auto; display:block; margin:auto;">
+       >
 </p>
 
 #### Churn Prediction 
@@ -102,21 +102,22 @@ Targeting the top 40% of the customers, we would capture about 95% of clients wh
  </p>
  
 #### 📊 General Findings
-- Contract structure is the strongest driver of churn: short-term (1-month) members show very high churn (>70%), while long-term (12-month) contracts have near-full retention (<5% churn).
-- Acquisition channels differ in quality: partner-company customers and referral-based signups have significantly lower churn, indicating higher-intent segments.
-- Geographic proximity impacts retention, with customers living farther from the gym exhibiting materially higher churn.
-- Churn is higher among newer and younger customers, pointing to gaps in early-stage engagement and onboarding.
-- Churn is highly concentrated and predictable: ~95% of churners fall within the top 40% high-risk segment, with specific clusters driving most attrition.
+- Contract structure is strongly associated with churn: customers on short-term (1-month) contracts show very high churn (>70%), while customers on long-term (12-month) contracts have substantially lower churn (<5%).
+- Acquisition channels differ in customer retention: partner-company and referral-based customers demonstrate lower churn, suggesting stronger retention among these customer segments.
+- Geographic proximity is associated with retention, with customers living farther from the gym exhibiting higher churn.
+- Churn is higher among newer and younger customers, highlighting potential weaknesses in early-stage engagement and onboarding.
+- Churn is concentrated among higher-risk customers: the model identifies approximately 95% of churners within the top 40% of customers ranked by predicted churn risk.
 
 #### 🎯 Recommendations
-- Focus retention efforts on the top 40% high-risk segment using predictive targeting to maximize impact.
-- Encourage migration to longer-term contracts through incentives or bundled offerings to reduce churn structurally.
-- Rebalance acquisition toward partner and referral channels to improve customer quality and long-term retention.
-- Strengthen early lifecycle engagement through onboarding and targeted interventions, particularly for newer and younger customers.
+- Prioritize retention interventions for the top 40% of customers identified as high risk, using targeted outreach and personalized engagement strategies.
+- Encourage migration to longer-term contracts through incentives or bundled offerings to improve customer retention.
+- Evaluate acquisition channel performance and prioritize partner and referral channels where their lower churn translates into stronger customer lifetime value.
+- Strengthen early lifecycle engagement through improved onboarding, targeted communication, and interventions for newer customers.
+- Use churn predictions to support retention prioritization while monitoring model performance and validating predictions against actual customer outcomes.
   
 
 # 📌 Project: A/A/B Test to Inform Business Decisions
-Investigated user behavior for a company's app, and conducted an A/A/B test to assist managers to make an informed business decision.
+Analyzed app user behavior and conducted an A/A/B test to evaluate product performance and support data-informed business decisions.
 
 ## [Detailed Analysis Notebook](https://nbviewer.org/github/Emmanuel-Nti/aab_testing/blob/master/AAB_testing.ipynb)
 
@@ -141,21 +142,23 @@ The funnel shows stages of customers' behavior on the app. The group sizes at ea
  </p>
  
 #### 📊 General Findings
-- Data quality checks confirmed reliable experimentation: no cross-group contamination and consistent group distributions, validating the integrity of the A/A/B test setup.
-- User funnel analysis shows the largest drop-off occurs early in the journey (main screen → offer stage, ~38%), indicating a key friction point in initial user engagement.
-- End-to-end conversion is relatively strong (~47%), suggesting the core product experience is effective once users progress beyond the initial stages.
-- Certain stages (e.g., tutorial) underperform and contribute negatively to conversion, highlighting potential unnecessary friction in the user journey.
-- No statistically significant differences were observed between A1 and A2 (A/A test) or between A and B, indicating both correct test randomization and no measurable impact from the tested change.
+- User distributions were broadly comparable across the experiment groups, and all groups were represented throughout the test period.
+- User funnel analysis shows the largest drop-off occurs early in the journey (main screen → offer stage, ~38%), identifying a key friction point in initial user engagement.
+- End-to-end conversion is approximately 47%, indicating that a substantial proportion of users who enter the funnel complete the tracked journey.
+- The tutorial stage shows comparatively weaker conversion, suggesting potential friction in the user journey.
+- The A/A test found no statistically significant difference between groups A1 and A2, providing no evidence of a difference in their measured outcomes.
+- The A/B test also found no statistically significant difference between groups A and B. The results therefore do not provide sufficient statistical evidence that the tested change improved conversion.
 
 #### 🎯 Recommendations
-- Do not roll out the tested change, as it does not deliver a statistically significant improvement over the control.
-- Prioritize optimization of early funnel stages (main screen → offer) where the largest user drop-off occurs.
-- Simplify or remove low-performing steps (e.g., tutorial) to reduce friction and improve conversion.
-- Implement targeted A/B tests at specific funnel stages to isolate and improve conversion bottlenecks.
+- Do not roll out the tested change based on the current experimental evidence, as a statistically significant improvement over the control group was not established.
+- Investigate the early funnel drop-off (main screen → offer) to identify usability issues and opportunities to improve initial engagement.
+- Review the tutorial experience to determine whether its steps introduce unnecessary friction or could be simplified.
+- Design follow-up experiments targeting specific funnel stages to isolate and address conversion bottlenecks.
+- Consider a larger sample or additional testing if detecting a commercially meaningful improvement justifies further experimentation.
 
 
 # 📌 Project: Business Metrics of Yandex Afisha
- As a Junior Data Analyst in the analytical department at Yandex. I analyzed the business metrics of the Yandex Afisha app to help the marketing experts optimize marketing expenses.
+Analyzed Yandex Afisha's business and marketing metrics to evaluate customer acquisition, engagement, retention, and marketing efficiency, and identify opportunities to optimize marketing expenditure.
  
 ## [Detailed Analysis Notebook](https://nbviewer.org/github/Emmanuel-Nti/Business-Metrics-of-Yandex-Afisha/blob/master/cohorts_analysis.ipynb) 
 
@@ -206,22 +209,26 @@ May 2018 cohort had the lowest return on investments. No cohort has recouped 100
  </p>
 
 #### 📊 General Findings
-- The app demonstrates a stable but modest user base (~23K MAU), with sharp traffic spikes driven by major commercial events (e.g., Black Friday), indicating high dependence on campaign-driven acquisition rather than consistent organic engagement.
-- User engagement is shallow: sessions average ~1 per day and ~60 seconds, suggesting limited content interaction and low perceived value beyond initial entry points.
-- Retention is critically low across all cohorts (<10% by month 1), with most users churning immediately after the first visit—highlighting a fundamental gap in product stickiness and lifecycle engagement.
-- Revenue is concentrated in a few high-performing cohorts and acquisition sources, with strong seasonality (Q4 peaks), while summer cohorts underperform—indicating demand sensitivity to external factors and inconsistent user quality.
-- Marketing efficiency is imbalanced: top-performing sources (1 & 2) deliver high revenue at relatively low cost, while others (notably source 3) show poor ROI; overall, no cohort has yet achieved full CAC payback, signaling unprofitable growth.
+- The app maintained a relatively stable user base of approximately 23K monthly active users, with daily traffic reaching its highest level on Black Friday (24.11.2017), highlighting the influence of major commercial events on user activity.
+- User engagement was relatively shallow, with sessions averaging approximately one per day and lasting around 60 seconds, suggesting opportunities to improve engagement depth.
+- Customer retention was low across all acquisition cohorts, with fewer than 10% of users returning by the first month, indicating challenges in sustaining engagement beyond initial visits.
+- The June 2017 cohort recorded the highest retention by month 11, demonstrating stronger long-term retention compared with other cohorts.
+- Lifetime value varied across acquisition cohorts: the September 2017 cohort recorded the highest LTV, while the June 2018 cohort had the lowest. The June 2017 cohort demonstrated the longest observed LTV contribution period.
+- Customer acquisition costs varied across cohorts, with August 2017 recording the highest monthly acquisition cost and May 2018 the lowest.
+- Marketing efficiency differed across cohorts: September 2017 achieved the highest ROMI, followed by June 2017, while May 2018 recorded the lowest return. No cohort recovered 100% of its marketing investment within the observed period.
 
 #### 🎯 Recommendations
-- Reallocate marketing spend toward high-ROI channels (sources 1 & 2) and systematically reduce or pause underperforming channels (e.g., source 3) until efficiency improves.
-- Address retention as the primary growth constraint by introducing lifecycle interventions (onboarding optimization, personalized recommendations, and re-engagement campaigns) to improve post-first-visit return rates.
-- Increase user engagement depth by enhancing in-app discovery and content value (e.g., event recommendations, reminders, or curated experiences) to extend session duration and frequency.
-- Shift performance measurement toward unit economics by tracking cohort-level CAC payback and LTV/CAC ratios, and using these to guide budget allocation and scaling decisions.
+- Prioritize marketing investment toward acquisition cohorts and channels demonstrating stronger LTV and ROMI, while investigating the factors behind weaker-performing segments.
+- Address low early-stage retention through improved onboarding, personalized recommendations, and lifecycle re-engagement campaigns.
+- Investigate the retention patterns of stronger-performing cohorts, particularly June 2017, to identify customer behaviours that could inform retention strategies.
+- Improve user engagement through enhanced in-app discovery, relevant event recommendations, reminders, and curated experiences.
+- Monitor cohort-level CAC, LTV, and ROMI to assess acquisition quality and guide marketing budget allocation.
+- Evaluate CAC payback over longer observation periods before increasing acquisition investment, given that none of the observed cohorts had fully recovered marketing costs.
 
 
 
 # 📌 Project: Product Range Analysis
-As a junior analyst at an online store that sells household goods, I analyzed the store's product range for the period 29/11/2018 to 07/12/2019.
+Analyzed historical transaction data from an online household goods store for the period 29/11/2018 to 07/12/2019 to evaluate product performance, purchasing patterns, and opportunities for product assortment optimization.
 ## [Detailed Analysis Notebook](https://nbviewer.org/github/Emmanuel-Nti/Product-Range-Analysis/blob/master/product_range_capstone.ipynb) 
 
 ## Software and Tools
@@ -246,19 +253,21 @@ About 99% of the products were sold together with others.
  </p>
 
 #### 📊 General Findings
-- Product prices vary widely, with the highest at £38,970.00 and an average unit price of ~£4.60, reflecting a mix of high-value and low-cost items in the catalog.
-- Large-volume orders are driven by wholesalers, evidenced by invoice 573585 containing 1,113 products; the top ten invoices confirm the store’s dependence on bulk buyers.
-- Kitchenware is the most frequently purchased category, while plant and accessories are the least, highlighting strong category-level demand disparities.
-- Total monthly orders increased by ~121% from December 2018 to November 2019, with revenues higher from August to November, reflecting clear seasonal effects.
-- Regency Cakestand 3 tier and paper craft little birdie are the top revenue-generating products (£174,200 and £168,469 respectively), while home decorations generates the highest average revenue (~£23 per unit).
-- A vast majority of products (99.7%) are purchased as part of additional assortments, highlighting strong cross-selling opportunities and customer interest in complementary products.
-- Certain product pairings dominate additional assortments (e.g., Jumbo bag and pink polka dot with Jumbo bag red retro spot), with Kitchenware most frequently included (~152,610 times).
+- Product prices vary considerably, with the highest recorded unit price at approximately £38,970 and an average unit price of approximately £4.60, reflecting a wide range of product price points.
+- Large-volume purchases are driven by wholesale customers, with invoice 573585 containing 1,113 products; the top ten invoices highlight the importance of distinguishing bulk purchasing from regular customer behaviour.
+- Kitchenware is the most frequently purchased category, while plants and accessories record comparatively lower purchase volumes, indicating differences in category-level demand.
+- Monthly order volumes increased by approximately 121% between December 2018 and November 2019, with revenue higher from August to November, suggesting seasonal variation in purchasing activity.
+- Regency Cakestand 3 Tier and Paper Craft Little Birdie were the highest revenue-generating products, contributing approximately £174,200 and £168,469 respectively. Home Decorations recorded the highest average revenue per unit, at approximately £23.
+- Approximately 99.7% of products were purchased as part of additional assortments, indicating substantial opportunities to analyse complementary purchasing behaviour and cross-selling patterns.
+- Certain product combinations occurred frequently, including combinations of Jumbo Bags and related variants, while Kitchenware appeared most frequently in additional assortments (~152,610 occurrences).
 
 #### 🎯 Recommendations
-- Implement a product recommendation system leveraging co-purchase patterns (99.7% of products sold with others) to increase basket size and cross-sell effectiveness.
-- Increase marketing investment in home decorations, which has high revenue per unit despite moderate purchase frequency, to maximize revenue impact.
-- Expand advertising for plant and accessories to increase order frequency and diversify revenue sources across categories.
-- Investigate the high cancellation rate for Regency Cakestand 3 tier (180 cancellations) and implement measures to reduce cancellations, as minimizing this would significantly improve revenue.
+- Develop product recommendation strategies using co-purchase patterns to identify complementary products, increase basket size, and improve cross-selling opportunities.
+- Evaluate high-revenue product categories by considering their contribution to revenue, purchase frequency, and profitability before increasing marketing investment.
+- Investigate lower-volume categories such as plants and accessories to identify opportunities for assortment optimization and targeted promotions.
+- Account for seasonal purchasing patterns when planning inventory, promotions, and marketing campaigns.
+- Investigate the approximately 180 cancellations recorded for Regency Cakestand 3 Tier to identify potential product, fulfilment, or customer-experience issues.
+- Segment wholesale and regular customers when evaluating product demand and purchasing behaviour to avoid misleading conclusions from bulk orders.
   
 
 
@@ -363,4 +372,3 @@ The PS2 platform is the most profitable platform, the PCFX platform is the least
 - Prioritize Action and Shooter genres for new releases, while minimizing investment in low-performing genres like Puzzle.
 - Leverage user reviews and platform ratings as key inputs for sales forecasting and marketing prioritization.
 - Consider ESRB ratings strategically in content design and marketing to optimize regional sales performance.
-
