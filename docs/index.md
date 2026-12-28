@@ -365,19 +365,24 @@ The PS2 platform is the most profitable platform, the PCFX platform is the least
  </p>
  
 #### 📊 General Findings
-- Video game releases grew significantly after 1994, with over 100 games released annually from 1994 to 2016, reflecting industry expansion and platform diversification.
-- PS3 and X360 dominate overall sales since 2010, particularly in Europe and North America, while Nintendo 3DS and PS3 lead in Japan.
-- New platforms generally appear within a year, while older platforms take ~8 years to fade; Atari 2600 had the longest lifecycle (35 years), illustrating long-term platform longevity potential.
-- Action and Shooter genres drive the majority of sales globally, with Action consistently among the top two genres across Europe, North America, and Japan; Puzzle is the least profitable genre.
-- Average sales per game are below $1 million across platforms; highest averages are on PS4 (about $0.8M) and lowest on GBA (~$0.05M), while positive correlation exists between user/platform reviews and game sales.
-- ESRB ratings influence sales across regions, suggesting regulatory and content suitability impact consumer purchase behavior.
+- Game releases expanded substantially from the mid-1990s, with more than 100 games released annually between 1994 and 2016. The number of releases peaked in 2008 and declined from 2010 onwards.
+- The average observed platform sales duration was approximately eight years in the dataset, while Atari 2600 had the longest recorded span at 35 years. These figures reflect observed historical data rather than a fixed platform lifecycle.
+- From 2010 onwards, PS3 and X360 recorded the highest cumulative sales overall among the platforms analyzed.
+- Regional platform preferences differed: X360 led sales in North America, followed by PS3; PS3 led in Europe, followed by X360; and Nintendo 3DS led in Japan, followed by PS3.
+- Average sales per game varied across platforms and remained below approximately $1 million. PS4 had the highest average sales per title at approximately $0.80 million, while GBA had the lowest at approximately $0.05 million.
+- Action generated the highest cumulative sales by genre, at approximately $700 million, while Shooter recorded the highest average sales per game. Puzzle was among the lowest-performing genres by sales.
+- Regional genre preferences varied: Action and Shooter led sales in Europe and North America, while Role-Playing and Action were the leading genres in Japan.
+- For PS3, X360, XOne, and PS4, critic scores showed positive and statistically significant correlations with game sales. User scores showed positive or negligible correlations that were not statistically significant in the reported tests. These relationships indicate association, not causation.
+- Average sales varied across ESRB rating categories and regions. Mature-rated games recorded the highest average sales in Europe and North America, while Everyone-rated games recorded the highest average sales in Japan. These descriptive differences do not establish that ratings caused differences in sales.
+- The comparison of average user ratings between Xbox One and PC found no statistically significant difference (p = 0.9115). This does not establish that the average ratings were identical.
+- The comparison of average user ratings between Action and Sports genres found a statistically significant difference (p = 0.0015).
 
 #### 🎯 Recommendations
-- Focus development and marketing on high-performing platforms (PS3, X360, PS4, 3DS) in their respective dominant regions to maximize sales potential.
-- Prioritize Action and Shooter genres for new releases, while minimizing investment in low-performing genres like Puzzle.
-- Leverage user reviews and platform ratings as key inputs for sales forecasting and marketing prioritization.
-- Consider ESRB ratings strategically in content design and marketing to optimize regional sales performance.
-
+- For the historical 2017 planning context, use regional platform sales patterns to guide marketing allocation: PS3 and X360 in Europe and North America, and Nintendo 3DS and PS3 in Japan.
+- Consider regional genre preferences when planning game portfolios and marketing campaigns, distinguishing Action's stronger cumulative sales from Shooter's higher average sales per game.
+- Incorporate professional critic scores as one of several indicators when evaluating potential game performance, while recognizing that the observed correlation with sales does not establish a causal relationship.
+- Use regional sales differences across ESRB rating categories as a descriptive input for market segmentation, without assuming that ratings directly determine sales performance.
+- Monitor platform and genre sales trends when planning marketing investment, and refresh the historical data before applying these findings to periods beyond the original 2017 planning context.
 
 
 
